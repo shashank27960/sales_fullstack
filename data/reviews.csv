@@ -1,0 +1,356 @@
+review_id,order_id,review_score,review_comment_title,review_comment_message,review_creation_date,review_answer_timestamp
+REV000001,ORD000005,5,Review,Product arrived damaged.,2023-06-15 22:00:00,2023-06-15 22:00:00
+REV000002,ORD000010,4,Review,Delivery was slow but product is good.,2023-01-26 00:00:00,2023-01-26 00:00:00
+REV000003,ORD000011,5,Review,Delivery was slow but product is good.,2024-05-17 13:00:00,2024-05-17 13:00:00
+REV000004,ORD000014,4,Review,Product arrived damaged.,2023-07-03 12:00:00,2023-07-03 12:00:00
+REV000005,ORD000017,3,Review,Great product! Fast delivery.,2024-07-16 16:00:00,2024-07-16 16:00:00
+REV000006,ORD000021,3,Review,Product arrived damaged.,2023-05-05 22:00:00,2023-05-05 22:00:00
+REV000007,ORD000024,4,Review,"Average product, could be better.",2024-06-08 00:00:00,2024-06-08 00:00:00
+REV000008,ORD000027,3,Review,Perfect! Exceeded expectations.,2023-06-04 22:00:00,2023-06-04 22:00:00
+REV000009,ORD000029,3,Review,"Good quality, as described.",2024-09-21 10:00:00,2024-09-21 10:00:00
+REV000010,ORD000031,4,Review,Product arrived damaged.,2023-03-19 08:00:00,2023-03-19 08:00:00
+REV000011,ORD000036,5,Review,"Average product, could be better.",2024-02-18 07:00:00,2024-02-18 07:00:00
+REV000012,ORD000038,2,Complaint,"Average product, could be better.",2024-10-21 07:00:00,2024-10-21 07:00:00
+REV000013,ORD000040,5,Review,Perfect! Exceeded expectations.,2024-12-15 06:00:00,2024-12-15 06:00:00
+REV000014,ORD000041,4,Review,Delivery was slow but product is good.,2023-06-05 05:00:00,2023-06-05 05:00:00
+REV000015,ORD000042,2,Complaint,Product arrived damaged.,2023-07-29 03:00:00,2023-07-29 03:00:00
+REV000016,ORD000044,4,Review,"Good quality, as described.",2023-11-05 23:00:00,2023-11-05 23:00:00
+REV000017,ORD000051,2,Complaint,Excellent! Will buy again.,2024-01-06 16:00:00,2024-01-06 16:00:00
+REV000018,ORD000055,4,Review,Perfect! Exceeded expectations.,2024-01-12 01:00:00,2024-01-12 01:00:00
+REV000019,ORD000057,1,Complaint,Great product! Fast delivery.,2024-07-06 00:00:00,2024-07-06 00:00:00
+REV000020,ORD000062,5,Review,Delivery was slow but product is good.,2024-12-09 21:00:00,2024-12-09 21:00:00
+REV000021,ORD000065,5,Review,"Average product, could be better.",2023-05-11 13:00:00,2023-05-11 13:00:00
+REV000022,ORD000070,5,Review,Product arrived damaged.,2024-01-03 09:00:00,2024-01-03 09:00:00
+REV000023,ORD000071,5,Review,Great product! Fast delivery.,2023-06-01 04:00:00,2023-06-01 04:00:00
+REV000024,ORD000073,3,Review,"Average product, could be better.",2024-01-08 10:00:00,2024-01-08 10:00:00
+REV000025,ORD000074,4,Review,Excellent! Will buy again.,2024-10-19 12:00:00,2024-10-19 12:00:00
+REV000026,ORD000077,5,Review,Perfect! Exceeded expectations.,2024-09-16 22:00:00,2024-09-16 22:00:00
+REV000027,ORD000083,5,Review,Great product! Fast delivery.,2023-12-04 23:00:00,2023-12-04 23:00:00
+REV000028,ORD000086,5,Review,Product arrived damaged.,2024-02-06 16:00:00,2024-02-06 16:00:00
+REV000029,ORD000092,4,Review,Perfect! Exceeded expectations.,2023-10-15 23:00:00,2023-10-15 23:00:00
+REV000030,ORD000093,4,Review,Delivery was slow but product is good.,2024-02-28 04:00:00,2024-02-28 04:00:00
+REV000031,ORD000095,5,Review,"Average product, could be better.",2024-10-07 20:00:00,2024-10-07 20:00:00
+REV000032,ORD000096,3,Review,"Average product, could be better.",2024-01-28 22:00:00,2024-01-28 22:00:00
+REV000033,ORD000097,2,Complaint,Not satisfied with the quality.,2024-06-11 02:00:00,2024-06-11 02:00:00
+REV000034,ORD000098,5,Review,Product arrived damaged.,2025-01-12 22:00:00,2025-01-12 22:00:00
+REV000035,ORD000099,5,Review,Excellent! Will buy again.,2024-06-24 09:00:00,2024-06-24 09:00:00
+REV000036,ORD000107,4,Review,Excellent! Will buy again.,2024-12-21 08:00:00,2024-12-21 08:00:00
+REV000037,ORD000111,3,Review,Delivery was slow but product is good.,2024-01-31 21:00:00,2024-01-31 21:00:00
+REV000038,ORD000117,2,Complaint,Not satisfied with the quality.,2024-02-16 23:00:00,2024-02-16 23:00:00
+REV000039,ORD000120,2,Complaint,"Average product, could be better.",2023-06-06 07:00:00,2023-06-06 07:00:00
+REV000040,ORD000121,3,Review,Delivery was slow but product is good.,2023-03-02 19:00:00,2023-03-02 19:00:00
+REV000041,ORD000124,5,Review,Delivery was slow but product is good.,2024-05-11 07:00:00,2024-05-11 07:00:00
+REV000042,ORD000125,5,Review,"Good quality, as described.",2024-11-05 04:00:00,2024-11-05 04:00:00
+REV000043,ORD000126,5,Review,Perfect! Exceeded expectations.,2023-02-25 12:00:00,2023-02-25 12:00:00
+REV000044,ORD000127,3,Review,Excellent! Will buy again.,2024-02-26 08:00:00,2024-02-26 08:00:00
+REV000045,ORD000128,5,Review,"Average product, could be better.",2023-11-09 13:00:00,2023-11-09 13:00:00
+REV000046,ORD000132,1,Complaint,Perfect! Exceeded expectations.,2023-11-17 13:00:00,2023-11-17 13:00:00
+REV000047,ORD000133,5,Review,Delivery was slow but product is good.,2024-10-29 02:00:00,2024-10-29 02:00:00
+REV000048,ORD000134,1,Complaint,Great product! Fast delivery.,2024-11-21 07:00:00,2024-11-21 07:00:00
+REV000049,ORD000137,2,Complaint,Perfect! Exceeded expectations.,2023-10-11 18:00:00,2023-10-11 18:00:00
+REV000050,ORD000139,5,Review,Excellent! Will buy again.,2024-12-27 20:00:00,2024-12-27 20:00:00
+REV000051,ORD000140,5,Review,Great product! Fast delivery.,2024-09-26 15:00:00,2024-09-26 15:00:00
+REV000052,ORD000149,5,Review,Not satisfied with the quality.,2023-11-22 23:00:00,2023-11-22 23:00:00
+REV000053,ORD000150,4,Review,"Average product, could be better.",2023-08-16 14:00:00,2023-08-16 14:00:00
+REV000054,ORD000154,4,Review,Not satisfied with the quality.,2024-12-08 19:00:00,2024-12-08 19:00:00
+REV000055,ORD000157,1,Complaint,"Good quality, as described.",2024-03-28 11:00:00,2024-03-28 11:00:00
+REV000056,ORD000158,5,Review,Perfect! Exceeded expectations.,2023-12-28 10:00:00,2023-12-28 10:00:00
+REV000057,ORD000159,4,Review,"Good quality, as described.",2024-11-25 03:00:00,2024-11-25 03:00:00
+REV000058,ORD000162,4,Review,"Average product, could be better.",2023-09-13 11:00:00,2023-09-13 11:00:00
+REV000059,ORD000171,4,Review,Excellent! Will buy again.,2024-03-10 12:00:00,2024-03-10 12:00:00
+REV000060,ORD000172,5,Review,Not satisfied with the quality.,2023-08-03 22:00:00,2023-08-03 22:00:00
+REV000061,ORD000174,5,Review,"Good quality, as described.",2024-09-28 15:00:00,2024-09-28 15:00:00
+REV000062,ORD000177,5,Review,Delivery was slow but product is good.,2024-05-19 16:00:00,2024-05-19 16:00:00
+REV000063,ORD000179,4,Review,Great product! Fast delivery.,2024-07-09 18:00:00,2024-07-09 18:00:00
+REV000064,ORD000181,5,Review,Product arrived damaged.,2023-12-03 14:00:00,2023-12-03 14:00:00
+REV000065,ORD000186,2,Complaint,Delivery was slow but product is good.,2024-06-01 06:00:00,2024-06-01 06:00:00
+REV000066,ORD000187,4,Review,Excellent! Will buy again.,2024-07-25 08:00:00,2024-07-25 08:00:00
+REV000067,ORD000189,5,Review,Perfect! Exceeded expectations.,2024-10-21 15:00:00,2024-10-21 15:00:00
+REV000068,ORD000191,4,Review,"Average product, could be better.",2024-10-06 07:00:00,2024-10-06 07:00:00
+REV000069,ORD000194,5,Review,Great product! Fast delivery.,2023-07-14 07:00:00,2023-07-14 07:00:00
+REV000070,ORD000195,5,Review,Delivery was slow but product is good.,2024-10-14 10:00:00,2024-10-14 10:00:00
+REV000071,ORD000199,2,Complaint,Delivery was slow but product is good.,2024-05-07 04:00:00,2024-05-07 04:00:00
+REV000072,ORD000205,5,Review,Excellent! Will buy again.,2024-02-18 05:00:00,2024-02-18 05:00:00
+REV000073,ORD000207,1,Complaint,"Good quality, as described.",2024-12-18 23:00:00,2024-12-18 23:00:00
+REV000074,ORD000208,5,Review,Perfect! Exceeded expectations.,2023-04-28 04:00:00,2023-04-28 04:00:00
+REV000075,ORD000209,3,Review,"Average product, could be better.",2024-10-07 15:00:00,2024-10-07 15:00:00
+REV000076,ORD000214,5,Review,Not satisfied with the quality.,2024-02-08 21:00:00,2024-02-08 21:00:00
+REV000077,ORD000215,3,Review,Not satisfied with the quality.,2023-11-29 05:00:00,2023-11-29 05:00:00
+REV000078,ORD000219,3,Review,"Good quality, as described.",2024-03-14 01:00:00,2024-03-14 01:00:00
+REV000079,ORD000220,5,Review,Delivery was slow but product is good.,2024-06-28 11:00:00,2024-06-28 11:00:00
+REV000080,ORD000222,3,Review,Not satisfied with the quality.,2023-10-22 03:00:00,2023-10-22 03:00:00
+REV000081,ORD000230,4,Review,Great product! Fast delivery.,2023-05-10 13:00:00,2023-05-10 13:00:00
+REV000082,ORD000231,4,Review,Not satisfied with the quality.,2024-07-29 02:00:00,2024-07-29 02:00:00
+REV000083,ORD000242,1,Complaint,Not satisfied with the quality.,2024-12-10 14:00:00,2024-12-10 14:00:00
+REV000084,ORD000248,4,Review,Perfect! Exceeded expectations.,2023-09-19 10:00:00,2023-09-19 10:00:00
+REV000085,ORD000252,4,Review,Delivery was slow but product is good.,2024-12-29 14:00:00,2024-12-29 14:00:00
+REV000086,ORD000253,2,Complaint,"Good quality, as described.",2023-04-24 11:00:00,2023-04-24 11:00:00
+REV000087,ORD000257,3,Review,Perfect! Exceeded expectations.,2024-12-04 22:00:00,2024-12-04 22:00:00
+REV000088,ORD000258,3,Review,Not satisfied with the quality.,2023-05-24 21:00:00,2023-05-24 21:00:00
+REV000089,ORD000261,3,Review,Product arrived damaged.,2024-07-12 21:00:00,2024-07-12 21:00:00
+REV000090,ORD000265,5,Review,"Good quality, as described.",2024-03-13 22:00:00,2024-03-13 22:00:00
+REV000091,ORD000266,5,Review,Delivery was slow but product is good.,2023-02-05 15:00:00,2023-02-05 15:00:00
+REV000092,ORD000273,5,Review,"Average product, could be better.",2024-01-11 22:00:00,2024-01-11 22:00:00
+REV000093,ORD000278,5,Review,Product arrived damaged.,2024-12-24 09:00:00,2024-12-24 09:00:00
+REV000094,ORD000280,5,Review,Great product! Fast delivery.,2023-10-14 17:00:00,2023-10-14 17:00:00
+REV000095,ORD000284,5,Review,Delivery was slow but product is good.,2023-03-14 11:00:00,2023-03-14 11:00:00
+REV000096,ORD000286,4,Review,"Average product, could be better.",2024-08-17 08:00:00,2024-08-17 08:00:00
+REV000097,ORD000295,3,Review,Product arrived damaged.,2023-05-23 07:00:00,2023-05-23 07:00:00
+REV000098,ORD000296,4,Review,Delivery was slow but product is good.,2023-04-24 07:00:00,2023-04-24 07:00:00
+REV000099,ORD000298,4,Review,Great product! Fast delivery.,2023-01-17 16:00:00,2023-01-17 16:00:00
+REV000100,ORD000300,5,Review,Perfect! Exceeded expectations.,2024-04-02 14:00:00,2024-04-02 14:00:00
+REV000101,ORD000301,2,Complaint,Great product! Fast delivery.,2024-02-07 23:00:00,2024-02-07 23:00:00
+REV000102,ORD000303,4,Review,Product arrived damaged.,2024-09-19 19:00:00,2024-09-19 19:00:00
+REV000103,ORD000309,5,Review,Not satisfied with the quality.,2024-08-31 05:00:00,2024-08-31 05:00:00
+REV000104,ORD000312,1,Complaint,Delivery was slow but product is good.,2024-07-12 16:00:00,2024-07-12 16:00:00
+REV000105,ORD000314,2,Complaint,Excellent! Will buy again.,2024-10-27 18:00:00,2024-10-27 18:00:00
+REV000106,ORD000315,4,Review,Great product! Fast delivery.,2024-03-27 23:00:00,2024-03-27 23:00:00
+REV000107,ORD000316,4,Review,Not satisfied with the quality.,2024-04-02 08:00:00,2024-04-02 08:00:00
+REV000108,ORD000317,4,Review,Excellent! Will buy again.,2024-12-01 00:00:00,2024-12-01 00:00:00
+REV000109,ORD000319,4,Review,Perfect! Exceeded expectations.,2024-01-09 10:00:00,2024-01-09 10:00:00
+REV000110,ORD000322,5,Review,Not satisfied with the quality.,2023-03-21 17:00:00,2023-03-21 17:00:00
+REV000111,ORD000325,4,Review,"Good quality, as described.",2023-05-12 15:00:00,2023-05-12 15:00:00
+REV000112,ORD000330,5,Review,Delivery was slow but product is good.,2023-03-10 12:00:00,2023-03-10 12:00:00
+REV000113,ORD000331,2,Complaint,Great product! Fast delivery.,2024-03-03 05:00:00,2024-03-03 05:00:00
+REV000114,ORD000332,4,Review,"Average product, could be better.",2023-04-04 12:00:00,2023-04-04 12:00:00
+REV000115,ORD000334,5,Review,Delivery was slow but product is good.,2024-09-12 08:00:00,2024-09-12 08:00:00
+REV000116,ORD000335,1,Complaint,Not satisfied with the quality.,2023-01-14 03:00:00,2023-01-14 03:00:00
+REV000117,ORD000343,2,Complaint,Product arrived damaged.,2023-12-09 21:00:00,2023-12-09 21:00:00
+REV000118,ORD000344,5,Review,"Average product, could be better.",2023-08-02 09:00:00,2023-08-02 09:00:00
+REV000119,ORD000346,4,Review,"Good quality, as described.",2023-08-13 05:00:00,2023-08-13 05:00:00
+REV000120,ORD000349,1,Complaint,Product arrived damaged.,2024-01-06 02:00:00,2024-01-06 02:00:00
+REV000121,ORD000351,5,Review,Delivery was slow but product is good.,2024-07-27 16:00:00,2024-07-27 16:00:00
+REV000122,ORD000357,4,Review,"Good quality, as described.",2023-02-12 01:00:00,2023-02-12 01:00:00
+REV000123,ORD000358,4,Review,"Good quality, as described.",2023-07-22 18:00:00,2023-07-22 18:00:00
+REV000124,ORD000361,2,Complaint,Excellent! Will buy again.,2024-03-22 13:00:00,2024-03-22 13:00:00
+REV000125,ORD000362,3,Review,"Good quality, as described.",2024-07-26 02:00:00,2024-07-26 02:00:00
+REV000126,ORD000364,5,Review,"Average product, could be better.",2023-10-12 12:00:00,2023-10-12 12:00:00
+REV000127,ORD000367,4,Review,"Average product, could be better.",2023-03-17 15:00:00,2023-03-17 15:00:00
+REV000128,ORD000369,3,Review,"Average product, could be better.",2024-01-18 14:00:00,2024-01-18 14:00:00
+REV000129,ORD000371,4,Review,"Good quality, as described.",2023-11-17 12:00:00,2023-11-17 12:00:00
+REV000130,ORD000372,5,Review,Excellent! Will buy again.,2024-09-19 15:00:00,2024-09-19 15:00:00
+REV000131,ORD000373,4,Review,"Average product, could be better.",2024-09-28 13:00:00,2024-09-28 13:00:00
+REV000132,ORD000376,5,Review,Product arrived damaged.,2025-01-05 19:00:00,2025-01-05 19:00:00
+REV000133,ORD000379,5,Review,Product arrived damaged.,2024-10-03 23:00:00,2024-10-03 23:00:00
+REV000134,ORD000380,4,Review,Great product! Fast delivery.,2023-11-21 23:00:00,2023-11-21 23:00:00
+REV000135,ORD000381,2,Complaint,Product arrived damaged.,2023-01-14 21:00:00,2023-01-14 21:00:00
+REV000136,ORD000383,1,Complaint,Great product! Fast delivery.,2024-06-07 10:00:00,2024-06-07 10:00:00
+REV000137,ORD000385,1,Complaint,Perfect! Exceeded expectations.,2023-12-18 05:00:00,2023-12-18 05:00:00
+REV000138,ORD000389,4,Review,Excellent! Will buy again.,2024-05-23 13:00:00,2024-05-23 13:00:00
+REV000139,ORD000390,4,Review,Not satisfied with the quality.,2024-04-14 05:00:00,2024-04-14 05:00:00
+REV000140,ORD000391,3,Review,Delivery was slow but product is good.,2023-04-24 05:00:00,2023-04-24 05:00:00
+REV000141,ORD000393,4,Review,Product arrived damaged.,2024-05-19 22:00:00,2024-05-19 22:00:00
+REV000142,ORD000394,5,Review,Excellent! Will buy again.,2024-03-24 11:00:00,2024-03-24 11:00:00
+REV000143,ORD000399,5,Review,"Average product, could be better.",2024-09-11 07:00:00,2024-09-11 07:00:00
+REV000144,ORD000402,2,Complaint,Perfect! Exceeded expectations.,2024-07-20 01:00:00,2024-07-20 01:00:00
+REV000145,ORD000409,4,Review,Product arrived damaged.,2024-06-28 13:00:00,2024-06-28 13:00:00
+REV000146,ORD000416,5,Review,Great product! Fast delivery.,2023-04-30 07:00:00,2023-04-30 07:00:00
+REV000147,ORD000421,5,Review,"Average product, could be better.",2023-10-12 00:00:00,2023-10-12 00:00:00
+REV000148,ORD000422,5,Review,"Good quality, as described.",2024-05-25 21:00:00,2024-05-25 21:00:00
+REV000149,ORD000425,5,Review,Product arrived damaged.,2024-06-24 00:00:00,2024-06-24 00:00:00
+REV000150,ORD000430,5,Review,Not satisfied with the quality.,2023-09-19 00:00:00,2023-09-19 00:00:00
+REV000151,ORD000431,5,Review,Delivery was slow but product is good.,2024-05-11 14:00:00,2024-05-11 14:00:00
+REV000152,ORD000433,3,Review,Great product! Fast delivery.,2023-03-09 11:00:00,2023-03-09 11:00:00
+REV000153,ORD000436,5,Review,Product arrived damaged.,2024-09-14 01:00:00,2024-09-14 01:00:00
+REV000154,ORD000437,1,Complaint,Delivery was slow but product is good.,2025-01-07 18:00:00,2025-01-07 18:00:00
+REV000155,ORD000441,5,Review,"Good quality, as described.",2024-12-06 07:00:00,2024-12-06 07:00:00
+REV000156,ORD000443,4,Review,Excellent! Will buy again.,2023-07-29 10:00:00,2023-07-29 10:00:00
+REV000157,ORD000444,4,Review,Excellent! Will buy again.,2024-09-17 02:00:00,2024-09-17 02:00:00
+REV000158,ORD000449,5,Review,Delivery was slow but product is good.,2023-07-02 19:00:00,2023-07-02 19:00:00
+REV000159,ORD000450,4,Review,Not satisfied with the quality.,2023-05-29 00:00:00,2023-05-29 00:00:00
+REV000160,ORD000451,4,Review,"Average product, could be better.",2024-12-03 22:00:00,2024-12-03 22:00:00
+REV000161,ORD000454,3,Review,Delivery was slow but product is good.,2024-10-04 05:00:00,2024-10-04 05:00:00
+REV000162,ORD000455,4,Review,"Good quality, as described.",2024-12-08 01:00:00,2024-12-08 01:00:00
+REV000163,ORD000457,5,Review,"Average product, could be better.",2024-04-30 10:00:00,2024-04-30 10:00:00
+REV000164,ORD000458,3,Review,Excellent! Will buy again.,2023-04-08 08:00:00,2023-04-08 08:00:00
+REV000165,ORD000459,2,Complaint,"Good quality, as described.",2023-03-09 01:00:00,2023-03-09 01:00:00
+REV000166,ORD000462,3,Review,Perfect! Exceeded expectations.,2024-07-10 13:00:00,2024-07-10 13:00:00
+REV000167,ORD000467,3,Review,Product arrived damaged.,2024-07-04 22:00:00,2024-07-04 22:00:00
+REV000168,ORD000468,4,Review,Not satisfied with the quality.,2024-05-21 23:00:00,2024-05-21 23:00:00
+REV000169,ORD000469,5,Review,Perfect! Exceeded expectations.,2023-08-25 23:00:00,2023-08-25 23:00:00
+REV000170,ORD000472,4,Review,Excellent! Will buy again.,2024-09-06 04:00:00,2024-09-06 04:00:00
+REV000171,ORD000473,4,Review,Perfect! Exceeded expectations.,2024-12-18 08:00:00,2024-12-18 08:00:00
+REV000172,ORD000475,4,Review,Not satisfied with the quality.,2024-10-17 01:00:00,2024-10-17 01:00:00
+REV000173,ORD000476,5,Review,Excellent! Will buy again.,2024-06-30 18:00:00,2024-06-30 18:00:00
+REV000174,ORD000477,4,Review,Excellent! Will buy again.,2023-05-03 09:00:00,2023-05-03 09:00:00
+REV000175,ORD000478,4,Review,Not satisfied with the quality.,2023-05-02 08:00:00,2023-05-02 08:00:00
+REV000176,ORD000479,5,Review,Excellent! Will buy again.,2024-07-04 13:00:00,2024-07-04 13:00:00
+REV000177,ORD000481,2,Complaint,Great product! Fast delivery.,2023-09-11 01:00:00,2023-09-11 01:00:00
+REV000178,ORD000483,2,Complaint,Delivery was slow but product is good.,2023-04-22 17:00:00,2023-04-22 17:00:00
+REV000179,ORD000484,5,Review,Perfect! Exceeded expectations.,2024-05-06 04:00:00,2024-05-06 04:00:00
+REV000180,ORD000487,5,Review,Product arrived damaged.,2023-07-05 22:00:00,2023-07-05 22:00:00
+REV000181,ORD000493,3,Review,"Average product, could be better.",2024-12-12 23:00:00,2024-12-12 23:00:00
+REV000182,ORD000500,1,Complaint,Great product! Fast delivery.,2023-06-28 09:00:00,2023-06-28 09:00:00
+REV000183,ORD000501,4,Review,Product arrived damaged.,2024-05-26 21:00:00,2024-05-26 21:00:00
+REV000184,ORD000504,5,Review,Great product! Fast delivery.,2023-12-05 08:00:00,2023-12-05 08:00:00
+REV000185,ORD000505,5,Review,Not satisfied with the quality.,2024-03-01 03:00:00,2024-03-01 03:00:00
+REV000186,ORD000516,5,Review,"Good quality, as described.",2024-04-21 06:00:00,2024-04-21 06:00:00
+REV000187,ORD000521,5,Review,"Average product, could be better.",2024-12-20 16:00:00,2024-12-20 16:00:00
+REV000188,ORD000526,3,Review,Delivery was slow but product is good.,2023-07-19 09:00:00,2023-07-19 09:00:00
+REV000189,ORD000530,2,Complaint,"Average product, could be better.",2023-03-03 19:00:00,2023-03-03 19:00:00
+REV000190,ORD000539,4,Review,Not satisfied with the quality.,2023-07-24 19:00:00,2023-07-24 19:00:00
+REV000191,ORD000540,5,Review,Excellent! Will buy again.,2023-07-05 00:00:00,2023-07-05 00:00:00
+REV000192,ORD000542,2,Complaint,"Average product, could be better.",2023-09-30 01:00:00,2023-09-30 01:00:00
+REV000193,ORD000545,5,Review,"Average product, could be better.",2023-03-29 22:00:00,2023-03-29 22:00:00
+REV000194,ORD000549,5,Review,Product arrived damaged.,2024-08-02 18:00:00,2024-08-02 18:00:00
+REV000195,ORD000550,2,Complaint,"Average product, could be better.",2023-09-19 18:00:00,2023-09-19 18:00:00
+REV000196,ORD000556,5,Review,Great product! Fast delivery.,2023-08-25 20:00:00,2023-08-25 20:00:00
+REV000197,ORD000564,3,Review,Product arrived damaged.,2024-06-14 07:00:00,2024-06-14 07:00:00
+REV000198,ORD000568,5,Review,Excellent! Will buy again.,2024-11-06 00:00:00,2024-11-06 00:00:00
+REV000199,ORD000571,5,Review,Product arrived damaged.,2023-08-24 03:00:00,2023-08-24 03:00:00
+REV000200,ORD000575,4,Review,Delivery was slow but product is good.,2023-04-25 13:00:00,2023-04-25 13:00:00
+REV000201,ORD000576,5,Review,Delivery was slow but product is good.,2023-05-21 19:00:00,2023-05-21 19:00:00
+REV000202,ORD000577,1,Complaint,Product arrived damaged.,2023-03-24 13:00:00,2023-03-24 13:00:00
+REV000203,ORD000579,4,Review,Product arrived damaged.,2024-01-15 21:00:00,2024-01-15 21:00:00
+REV000204,ORD000580,5,Review,"Good quality, as described.",2023-08-31 22:00:00,2023-08-31 22:00:00
+REV000205,ORD000583,3,Review,Not satisfied with the quality.,2024-11-09 15:00:00,2024-11-09 15:00:00
+REV000206,ORD000584,5,Review,Great product! Fast delivery.,2024-07-20 13:00:00,2024-07-20 13:00:00
+REV000207,ORD000587,2,Complaint,Excellent! Will buy again.,2024-07-24 07:00:00,2024-07-24 07:00:00
+REV000208,ORD000588,5,Review,Not satisfied with the quality.,2023-09-05 14:00:00,2023-09-05 14:00:00
+REV000209,ORD000592,4,Review,Excellent! Will buy again.,2023-06-13 00:00:00,2023-06-13 00:00:00
+REV000210,ORD000595,5,Review,"Good quality, as described.",2024-04-23 03:00:00,2024-04-23 03:00:00
+REV000211,ORD000596,5,Review,Product arrived damaged.,2024-07-05 17:00:00,2024-07-05 17:00:00
+REV000212,ORD000601,5,Review,"Average product, could be better.",2023-09-08 05:00:00,2023-09-08 05:00:00
+REV000213,ORD000602,4,Review,Not satisfied with the quality.,2023-07-24 11:00:00,2023-07-24 11:00:00
+REV000214,ORD000611,5,Review,Product arrived damaged.,2024-09-03 12:00:00,2024-09-03 12:00:00
+REV000215,ORD000613,2,Complaint,Great product! Fast delivery.,2024-01-28 01:00:00,2024-01-28 01:00:00
+REV000216,ORD000620,4,Review,Great product! Fast delivery.,2023-04-19 04:00:00,2023-04-19 04:00:00
+REV000217,ORD000621,4,Review,Perfect! Exceeded expectations.,2023-04-09 19:00:00,2023-04-09 19:00:00
+REV000218,ORD000623,5,Review,Great product! Fast delivery.,2023-05-11 10:00:00,2023-05-11 10:00:00
+REV000219,ORD000632,4,Review,Excellent! Will buy again.,2023-06-20 01:00:00,2023-06-20 01:00:00
+REV000220,ORD000635,3,Review,Delivery was slow but product is good.,2024-11-18 10:00:00,2024-11-18 10:00:00
+REV000221,ORD000636,5,Review,"Average product, could be better.",2023-07-11 17:00:00,2023-07-11 17:00:00
+REV000222,ORD000639,5,Review,Not satisfied with the quality.,2024-01-09 16:00:00,2024-01-09 16:00:00
+REV000223,ORD000641,3,Review,Product arrived damaged.,2024-06-30 01:00:00,2024-06-30 01:00:00
+REV000224,ORD000642,1,Complaint,Perfect! Exceeded expectations.,2023-11-03 23:00:00,2023-11-03 23:00:00
+REV000225,ORD000644,4,Review,"Average product, could be better.",2023-01-14 17:00:00,2023-01-14 17:00:00
+REV000226,ORD000647,1,Complaint,"Average product, could be better.",2024-02-08 13:00:00,2024-02-08 13:00:00
+REV000227,ORD000652,5,Review,"Good quality, as described.",2023-12-24 05:00:00,2023-12-24 05:00:00
+REV000228,ORD000657,5,Review,Product arrived damaged.,2024-09-25 01:00:00,2024-09-25 01:00:00
+REV000229,ORD000664,3,Review,"Good quality, as described.",2023-10-02 12:00:00,2023-10-02 12:00:00
+REV000230,ORD000666,3,Review,Great product! Fast delivery.,2024-03-15 21:00:00,2024-03-15 21:00:00
+REV000231,ORD000667,5,Review,"Average product, could be better.",2023-07-17 13:00:00,2023-07-17 13:00:00
+REV000232,ORD000673,2,Complaint,Great product! Fast delivery.,2023-03-14 14:00:00,2023-03-14 14:00:00
+REV000233,ORD000675,1,Complaint,Great product! Fast delivery.,2023-09-30 23:00:00,2023-09-30 23:00:00
+REV000234,ORD000681,5,Review,Great product! Fast delivery.,2023-03-23 06:00:00,2023-03-23 06:00:00
+REV000235,ORD000684,1,Complaint,Perfect! Exceeded expectations.,2024-04-12 03:00:00,2024-04-12 03:00:00
+REV000236,ORD000686,3,Review,"Average product, could be better.",2023-08-09 11:00:00,2023-08-09 11:00:00
+REV000237,ORD000688,2,Complaint,Perfect! Exceeded expectations.,2023-04-09 07:00:00,2023-04-09 07:00:00
+REV000238,ORD000689,3,Review,"Average product, could be better.",2024-02-10 20:00:00,2024-02-10 20:00:00
+REV000239,ORD000690,1,Complaint,Product arrived damaged.,2024-10-14 09:00:00,2024-10-14 09:00:00
+REV000240,ORD000696,5,Review,Delivery was slow but product is good.,2024-01-17 03:00:00,2024-01-17 03:00:00
+REV000241,ORD000700,5,Review,Delivery was slow but product is good.,2023-07-25 03:00:00,2023-07-25 03:00:00
+REV000242,ORD000701,4,Review,"Average product, could be better.",2024-10-31 01:00:00,2024-10-31 01:00:00
+REV000243,ORD000704,4,Review,Perfect! Exceeded expectations.,2023-07-17 05:00:00,2023-07-17 05:00:00
+REV000244,ORD000709,4,Review,Not satisfied with the quality.,2024-01-03 03:00:00,2024-01-03 03:00:00
+REV000245,ORD000710,3,Review,"Average product, could be better.",2024-12-19 03:00:00,2024-12-19 03:00:00
+REV000246,ORD000711,5,Review,"Average product, could be better.",2024-02-18 05:00:00,2024-02-18 05:00:00
+REV000247,ORD000712,4,Review,"Average product, could be better.",2023-09-19 01:00:00,2023-09-19 01:00:00
+REV000248,ORD000717,4,Review,Great product! Fast delivery.,2023-08-09 00:00:00,2023-08-09 00:00:00
+REV000249,ORD000718,2,Complaint,Delivery was slow but product is good.,2023-05-07 16:00:00,2023-05-07 16:00:00
+REV000250,ORD000721,5,Review,Not satisfied with the quality.,2024-01-21 06:00:00,2024-01-21 06:00:00
+REV000251,ORD000722,4,Review,"Average product, could be better.",2024-09-30 22:00:00,2024-09-30 22:00:00
+REV000252,ORD000724,3,Review,"Average product, could be better.",2023-09-13 21:00:00,2023-09-13 21:00:00
+REV000253,ORD000729,4,Review,"Good quality, as described.",2024-09-10 12:00:00,2024-09-10 12:00:00
+REV000254,ORD000730,5,Review,Great product! Fast delivery.,2023-11-09 17:00:00,2023-11-09 17:00:00
+REV000255,ORD000731,4,Review,Perfect! Exceeded expectations.,2024-10-31 09:00:00,2024-10-31 09:00:00
+REV000256,ORD000738,4,Review,Product arrived damaged.,2024-07-07 16:00:00,2024-07-07 16:00:00
+REV000257,ORD000739,2,Complaint,Product arrived damaged.,2023-08-22 15:00:00,2023-08-22 15:00:00
+REV000258,ORD000740,4,Review,Delivery was slow but product is good.,2024-06-03 06:00:00,2024-06-03 06:00:00
+REV000259,ORD000743,4,Review,Great product! Fast delivery.,2023-11-19 05:00:00,2023-11-19 05:00:00
+REV000260,ORD000747,5,Review,Product arrived damaged.,2024-12-07 06:00:00,2024-12-07 06:00:00
+REV000261,ORD000750,4,Review,Not satisfied with the quality.,2024-01-28 03:00:00,2024-01-28 03:00:00
+REV000262,ORD000753,5,Review,"Average product, could be better.",2023-02-10 19:00:00,2023-02-10 19:00:00
+REV000263,ORD000754,4,Review,"Average product, could be better.",2023-11-13 01:00:00,2023-11-13 01:00:00
+REV000264,ORD000756,3,Review,Excellent! Will buy again.,2024-08-11 10:00:00,2024-08-11 10:00:00
+REV000265,ORD000757,5,Review,"Average product, could be better.",2023-06-04 17:00:00,2023-06-04 17:00:00
+REV000266,ORD000759,3,Review,Great product! Fast delivery.,2023-04-07 23:00:00,2023-04-07 23:00:00
+REV000267,ORD000773,5,Review,"Average product, could be better.",2024-03-30 21:00:00,2024-03-30 21:00:00
+REV000268,ORD000774,3,Review,Excellent! Will buy again.,2024-03-09 04:00:00,2024-03-09 04:00:00
+REV000269,ORD000779,5,Review,"Average product, could be better.",2023-06-09 19:00:00,2023-06-09 19:00:00
+REV000270,ORD000783,5,Review,"Good quality, as described.",2024-02-04 14:00:00,2024-02-04 14:00:00
+REV000271,ORD000788,5,Review,Not satisfied with the quality.,2023-12-04 08:00:00,2023-12-04 08:00:00
+REV000272,ORD000789,5,Review,Great product! Fast delivery.,2024-06-13 06:00:00,2024-06-13 06:00:00
+REV000273,ORD000796,5,Review,Excellent! Will buy again.,2024-08-17 10:00:00,2024-08-17 10:00:00
+REV000274,ORD000803,5,Review,Not satisfied with the quality.,2024-10-22 00:00:00,2024-10-22 00:00:00
+REV000275,ORD000806,2,Complaint,Delivery was slow but product is good.,2024-01-20 06:00:00,2024-01-20 06:00:00
+REV000276,ORD000807,5,Review,"Average product, could be better.",2024-09-27 07:00:00,2024-09-27 07:00:00
+REV000277,ORD000808,2,Complaint,Product arrived damaged.,2024-02-08 08:00:00,2024-02-08 08:00:00
+REV000278,ORD000809,1,Complaint,"Average product, could be better.",2023-02-11 03:00:00,2023-02-11 03:00:00
+REV000279,ORD000811,4,Review,Great product! Fast delivery.,2024-10-04 08:00:00,2024-10-04 08:00:00
+REV000280,ORD000816,4,Review,Great product! Fast delivery.,2024-08-12 01:00:00,2024-08-12 01:00:00
+REV000281,ORD000820,5,Review,Product arrived damaged.,2023-05-12 12:00:00,2023-05-12 12:00:00
+REV000282,ORD000822,4,Review,Delivery was slow but product is good.,2025-01-04 13:00:00,2025-01-04 13:00:00
+REV000283,ORD000823,4,Review,"Good quality, as described.",2024-11-10 22:00:00,2024-11-10 22:00:00
+REV000284,ORD000824,3,Review,"Good quality, as described.",2023-05-12 22:00:00,2023-05-12 22:00:00
+REV000285,ORD000826,5,Review,"Good quality, as described.",2023-06-25 01:00:00,2023-06-25 01:00:00
+REV000286,ORD000827,5,Review,"Good quality, as described.",2023-12-29 13:00:00,2023-12-29 13:00:00
+REV000287,ORD000828,4,Review,Great product! Fast delivery.,2023-06-03 12:00:00,2023-06-03 12:00:00
+REV000288,ORD000829,3,Review,Not satisfied with the quality.,2024-04-08 19:00:00,2024-04-08 19:00:00
+REV000289,ORD000833,3,Review,Excellent! Will buy again.,2024-03-08 05:00:00,2024-03-08 05:00:00
+REV000290,ORD000835,3,Review,"Good quality, as described.",2023-07-22 10:00:00,2023-07-22 10:00:00
+REV000291,ORD000836,3,Review,"Good quality, as described.",2023-02-22 19:00:00,2023-02-22 19:00:00
+REV000292,ORD000837,1,Complaint,Great product! Fast delivery.,2023-04-09 04:00:00,2023-04-09 04:00:00
+REV000293,ORD000839,4,Review,Product arrived damaged.,2024-08-13 12:00:00,2024-08-13 12:00:00
+REV000294,ORD000843,4,Review,Perfect! Exceeded expectations.,2023-08-16 21:00:00,2023-08-16 21:00:00
+REV000295,ORD000845,5,Review,Great product! Fast delivery.,2025-01-06 19:00:00,2025-01-06 19:00:00
+REV000296,ORD000847,5,Review,"Average product, could be better.",2024-06-29 23:00:00,2024-06-29 23:00:00
+REV000297,ORD000850,4,Review,Product arrived damaged.,2023-08-12 16:00:00,2023-08-12 16:00:00
+REV000298,ORD000853,5,Review,Excellent! Will buy again.,2023-12-11 01:00:00,2023-12-11 01:00:00
+REV000299,ORD000854,1,Complaint,Perfect! Exceeded expectations.,2024-08-22 16:00:00,2024-08-22 16:00:00
+REV000300,ORD000856,3,Review,Excellent! Will buy again.,2024-05-20 10:00:00,2024-05-20 10:00:00
+REV000301,ORD000857,3,Review,Not satisfied with the quality.,2024-03-17 00:00:00,2024-03-17 00:00:00
+REV000302,ORD000858,4,Review,Excellent! Will buy again.,2024-12-08 21:00:00,2024-12-08 21:00:00
+REV000303,ORD000859,4,Review,Delivery was slow but product is good.,2024-12-07 22:00:00,2024-12-07 22:00:00
+REV000304,ORD000861,4,Review,Perfect! Exceeded expectations.,2024-09-25 01:00:00,2024-09-25 01:00:00
+REV000305,ORD000862,2,Complaint,Excellent! Will buy again.,2023-11-27 22:00:00,2023-11-27 22:00:00
+REV000306,ORD000863,3,Review,Perfect! Exceeded expectations.,2023-09-19 00:00:00,2023-09-19 00:00:00
+REV000307,ORD000864,5,Review,Product arrived damaged.,2023-11-14 12:00:00,2023-11-14 12:00:00
+REV000308,ORD000866,4,Review,Product arrived damaged.,2023-07-29 22:00:00,2023-07-29 22:00:00
+REV000309,ORD000872,5,Review,Great product! Fast delivery.,2023-08-09 21:00:00,2023-08-09 21:00:00
+REV000310,ORD000873,4,Review,"Good quality, as described.",2023-11-30 05:00:00,2023-11-30 05:00:00
+REV000311,ORD000875,5,Review,"Average product, could be better.",2023-08-13 11:00:00,2023-08-13 11:00:00
+REV000312,ORD000876,5,Review,"Good quality, as described.",2024-12-30 19:00:00,2024-12-30 19:00:00
+REV000313,ORD000877,4,Review,Perfect! Exceeded expectations.,2024-10-01 22:00:00,2024-10-01 22:00:00
+REV000314,ORD000881,3,Review,"Average product, could be better.",2023-08-09 22:00:00,2023-08-09 22:00:00
+REV000315,ORD000884,5,Review,Excellent! Will buy again.,2023-09-11 15:00:00,2023-09-11 15:00:00
+REV000316,ORD000885,5,Review,"Average product, could be better.",2024-01-23 02:00:00,2024-01-23 02:00:00
+REV000317,ORD000887,5,Review,Product arrived damaged.,2024-01-13 07:00:00,2024-01-13 07:00:00
+REV000318,ORD000888,3,Review,Excellent! Will buy again.,2023-12-31 15:00:00,2023-12-31 15:00:00
+REV000319,ORD000889,5,Review,Great product! Fast delivery.,2023-05-05 21:00:00,2023-05-05 21:00:00
+REV000320,ORD000891,3,Review,"Good quality, as described.",2024-07-25 11:00:00,2024-07-25 11:00:00
+REV000321,ORD000894,4,Review,Delivery was slow but product is good.,2023-04-06 00:00:00,2023-04-06 00:00:00
+REV000322,ORD000898,4,Review,Excellent! Will buy again.,2023-04-15 14:00:00,2023-04-15 14:00:00
+REV000323,ORD000899,4,Review,Perfect! Exceeded expectations.,2023-06-11 19:00:00,2023-06-11 19:00:00
+REV000324,ORD000901,4,Review,Excellent! Will buy again.,2023-12-08 20:00:00,2023-12-08 20:00:00
+REV000325,ORD000902,5,Review,Perfect! Exceeded expectations.,2024-03-27 22:00:00,2024-03-27 22:00:00
+REV000326,ORD000903,5,Review,Excellent! Will buy again.,2024-06-23 02:00:00,2024-06-23 02:00:00
+REV000327,ORD000904,5,Review,Product arrived damaged.,2024-07-30 04:00:00,2024-07-30 04:00:00
+REV000328,ORD000907,4,Review,Not satisfied with the quality.,2024-07-19 14:00:00,2024-07-19 14:00:00
+REV000329,ORD000908,4,Review,Excellent! Will buy again.,2024-08-09 01:00:00,2024-08-09 01:00:00
+REV000330,ORD000910,5,Review,Perfect! Exceeded expectations.,2023-06-12 23:00:00,2023-06-12 23:00:00
+REV000331,ORD000914,2,Complaint,Not satisfied with the quality.,2023-01-26 13:00:00,2023-01-26 13:00:00
+REV000332,ORD000915,2,Complaint,"Average product, could be better.",2024-06-09 18:00:00,2024-06-09 18:00:00
+REV000333,ORD000916,4,Review,Great product! Fast delivery.,2023-02-24 13:00:00,2023-02-24 13:00:00
+REV000334,ORD000920,5,Review,Excellent! Will buy again.,2024-12-19 17:00:00,2024-12-19 17:00:00
+REV000335,ORD000925,5,Review,"Average product, could be better.",2024-08-20 11:00:00,2024-08-20 11:00:00
+REV000336,ORD000926,4,Review,Product arrived damaged.,2024-10-12 02:00:00,2024-10-12 02:00:00
+REV000337,ORD000927,4,Review,Perfect! Exceeded expectations.,2023-03-26 18:00:00,2023-03-26 18:00:00
+REV000338,ORD000928,5,Review,"Average product, could be better.",2023-09-27 01:00:00,2023-09-27 01:00:00
+REV000339,ORD000930,1,Complaint,Excellent! Will buy again.,2023-07-07 17:00:00,2023-07-07 17:00:00
+REV000340,ORD000934,5,Review,"Good quality, as described.",2023-12-29 04:00:00,2023-12-29 04:00:00
+REV000341,ORD000940,5,Review,Excellent! Will buy again.,2024-11-06 18:00:00,2024-11-06 18:00:00
+REV000342,ORD000944,3,Review,Not satisfied with the quality.,2023-03-16 01:00:00,2023-03-16 01:00:00
+REV000343,ORD000947,5,Review,"Good quality, as described.",2023-08-18 15:00:00,2023-08-18 15:00:00
+REV000344,ORD000949,4,Review,Excellent! Will buy again.,2023-07-16 08:00:00,2023-07-16 08:00:00
+REV000345,ORD000952,4,Review,Perfect! Exceeded expectations.,2023-03-15 01:00:00,2023-03-15 01:00:00
+REV000346,ORD000954,3,Review,Great product! Fast delivery.,2024-02-19 12:00:00,2024-02-19 12:00:00
+REV000347,ORD000960,5,Review,Delivery was slow but product is good.,2024-05-28 07:00:00,2024-05-28 07:00:00
+REV000348,ORD000961,5,Review,"Average product, could be better.",2023-09-04 01:00:00,2023-09-04 01:00:00
+REV000349,ORD000967,4,Review,"Good quality, as described.",2024-10-18 05:00:00,2024-10-18 05:00:00
+REV000350,ORD000975,4,Review,Product arrived damaged.,2023-01-20 12:00:00,2023-01-20 12:00:00
+REV000351,ORD000981,5,Review,Excellent! Will buy again.,2024-12-22 00:00:00,2024-12-22 00:00:00
+REV000352,ORD000983,3,Review,Delivery was slow but product is good.,2023-06-16 02:00:00,2023-06-16 02:00:00
+REV000353,ORD000992,5,Review,Delivery was slow but product is good.,2024-05-06 08:00:00,2024-05-06 08:00:00
+REV000354,ORD000994,5,Review,"Average product, could be better.",2024-09-28 06:00:00,2024-09-28 06:00:00
+REV000355,ORD000997,5,Review,Great product! Fast delivery.,2023-12-15 03:00:00,2023-12-15 03:00:00
