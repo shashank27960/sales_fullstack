@@ -90,7 +90,7 @@ When answering:
         
         # Simple keyword-based routing (can be enhanced with LLM-based classification)
         if any(word in query_intent.lower() for word in ['product', 'category', 'categories']):
-            products = await self.db.products.find().to_list(1000)
+            products = await self.db.products.find({}, {'_id': 0}).to_list(1000)
             result_data['products'] = products[:10]  # Limit results
             
             # Get category statistics
@@ -102,7 +102,7 @@ When answering:
             result_data['category_stats'] = categories
         
         if any(word in query_intent.lower() for word in ['order', 'orders', 'sales']):
-            orders = await self.db.orders.find().limit(10).to_list(10)
+            orders = await self.db.orders.find({}, {'_id': 0}).limit(10).to_list(10)
             result_data['sample_orders'] = orders
             
             # Order statistics
@@ -114,7 +114,7 @@ When answering:
             result_data['order_stats'] = order_stats
         
         if any(word in query_intent.lower() for word in ['review', 'rating', 'feedback']):
-            reviews = await self.db.reviews.find().limit(10).to_list(10)
+            reviews = await self.db.reviews.find({}, {'_id': 0}).limit(10).to_list(10)
             result_data['sample_reviews'] = reviews
             
             # Rating statistics
