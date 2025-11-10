@@ -15,7 +15,10 @@ import {
   Users, 
   Star,
   MessageSquare,
-  Plus
+  Plus,
+  Database,
+  Brain,
+  Zap
 } from 'lucide-react';
 import DataVisualization from '../components/DataVisualization';
 import { toast } from 'sonner';
@@ -77,13 +80,13 @@ const ChatInterface = () => {
   const createNewSession = async () => {
     try {
       const response = await axios.post(`${API}/sessions`, {
-        session_name: `Chat ${sessions.length + 1}`
+        session_name: `Analysis Session ${sessions.length + 1}`
       });
       const newSession = response.data;
       setSessions([newSession, ...sessions]);
       setCurrentSession(newSession);
       setMessages([]);
-      toast.success('New chat session created');
+      toast.success('New session created');
     } catch (error) {
       console.error('Error creating session:', error);
       toast.error('Failed to create session');
@@ -146,7 +149,7 @@ const ChatInterface = () => {
       toast.error('Failed to send message');
       const errorMessage = {
         role: 'assistant',
-        content: 'Sorry, I encountered an error processing your request.',
+        content: 'Sorry, I encountered an error processing your request. Please try again.',
         timestamp: new Date().toISOString()
       };
       setMessages(prev => [...prev, errorMessage]);
@@ -183,10 +186,24 @@ const ChatInterface = () => {
         <div className="mb-8">
           <div className="flex items-center justify-between mb-6">
             <div>
-              <h1 className="text-5xl font-bold mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif', color: '#0f172a' }}>
-                E-commerce Insights AI
-              </h1>
-              <p className="text-lg text-slate-600">Intelligent data analysis powered by GPT-4o</p>
+              <div className="flex items-center gap-3 mb-2">
+                <div className="bg-gradient-to-br from-blue-500 to-indigo-600 p-3 rounded-2xl shadow-lg">
+                  <Brain className="h-8 w-8 text-white" />
+                </div>
+                <h1 className="text-5xl font-bold" style={{ fontFamily: 'Space Grotesk, sans-serif', color: '#0f172a' }}>
+                  E-commerce Insights AI
+                </h1>
+              </div>
+              <div className="flex items-center gap-4 ml-1">
+                <Badge className="bg-blue-100 text-blue-700 hover:bg-blue-100 text-sm px-3 py-1">
+                  <Database className="h-3 w-3 mr-1" />
+                  Multi-Agent System
+                </Badge>
+                <Badge className="bg-emerald-100 text-emerald-700 hover:bg-emerald-100 text-sm px-3 py-1">
+                  <Zap className="h-3 w-3 mr-1" />
+                  Real-time Analysis
+                </Badge>
+              </div>
             </div>
             <div className="flex items-center gap-4">
               <Button
@@ -280,10 +297,13 @@ const ChatInterface = () => {
                         <Sparkles className="h-12 w-12 text-indigo-600" />
                       </div>
                       <h3 className="text-2xl font-bold mb-2 text-slate-900">Start Your Analysis</h3>
-                      <p className="text-slate-600 max-w-md">
+                      <p className="text-slate-600 max-w-md mb-2">
                         Ask me anything about your e-commerce data - sales trends, customer insights, product performance, and more!
                       </p>
-                      <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-6 max-w-2xl">
+                      <p className="text-sm text-slate-500 mb-6">
+                        Try these example questions to get started:
+                      </p>
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 max-w-2xl">
                         <Button
                           variant="outline"
                           data-testid="example-question-1"
